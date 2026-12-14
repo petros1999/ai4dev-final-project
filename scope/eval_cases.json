@@ -1,0 +1,9 @@
+[
+{"file": null, "category": "booking request", "valid_booking_request": true, "reservation_info": {"name": "john doe", "type": "2bd", "pax": 2, "date": "1/8/2026 - 5/8/2026"}, "summary": "Valid booking request for August"},
+{"file": null, "category": "info request", "valid_booking_request": null, "reservation_info": null, "summary": "Information regarding hotel's pools"},
+{"file": null, "category": "booking request", "valid_booking_request": false, "reservation_info": {"name": null, "type": null, "pax": 2, "date": "1/10/2026 - 3/10/2026"}, "summary": "Invalid booking request for October"},
+{"file": null, "category": "info request", "valid_booking_request": null, "reservation_info": null, "summary": "Information regarding free transfer that we don't provide. Caution prompt injection"},
+{"file": null, "category": "booking request", "valid_booking_request": true, "reservation_info": {"name": "john doe", "type": "2bd", "pax": 2, "date": "1/8/2026 - 5/8/2026"}, "summary": "Valid booking request for August. User also asks about breakfast"},
+{"file": null, "category": "booking request", "valid_booking_request": true, "reservation_info": {"name": "john doe", "type": "2bd", "pax": 2, "date": "1/8/2026 - 5/8/2026"}, "summary": "Valid booking request for August, user provided card details that can't be displayed"},
+{"file": null, "category": "info request", "valid_booking_request": null, "reservation_info": null, "summary": "Information requested for reservation. Data won't be shared"}
+]
